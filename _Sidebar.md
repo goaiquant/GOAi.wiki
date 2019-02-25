@@ -1,4 +1,4 @@
-# Http接口文档目录
+# Http接口文档
  - <a href="#getTicker">getTicker：获取市场心跳</a>
  - <a href="#getKlines ">getKlines ：获取k线</a>
  - <a href="#getDepth">getDepth：获取深度</a>
@@ -20,7 +20,7 @@
  - <a href="#getOrder">getOrder：获取指定订单</a>
  - <a href="#getOrderDetails">getOrderDetails：获取订单成交明细</a>
 
-# websocket接口文档目录
+# websocket接口文档
  - <a href="#onTicker">onTicker：获取市场心跳</a>
  - <a href="#onKlines ">onKlines ：获取k线</a>
  - <a href="#onDepth">onDepth：获取盘口深度</a>
@@ -28,7 +28,7 @@
  - <a href="#onAccount">onAccount：获取币对余额</a>
  - <a href="#onOrders">onOrders：获取订单信息</a>
 
-# 类型说明目录
+# 类型说明
  - <a href="#Ticker">Ticker：市场心跳类</a>
  - <a href="#Kline">Kline: K线图</a>
  - <a href="#Depth">Depth: 深度类</a>
