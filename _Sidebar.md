@@ -30,7 +30,7 @@
 
 # 类型说明目录
  - <a href="#Ticker">Ticker：市场心跳类</a>
- - <a href="#Kline "Kline: K线图</a>
+ - <a href="#Kline">Kline: K线图</a>
  - <a href="#Depth">Depth: 深度类</a>
  - <a href="#Trade">Trade：成交订单类</a>
  - <a href="#Balance">Balance：币余额类</a>
