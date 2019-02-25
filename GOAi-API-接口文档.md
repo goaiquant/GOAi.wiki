@@ -75,14 +75,14 @@ Trades|成交记录列表
 ---|---
 Balances|账户下所有币余额信息
 
-### <a name="getAcquote">getAcquote：获取某个币对账户信息</a>
+### <a name="getAccount">getAccount：获取某个币对账户信息</a>
 > ##### 函数原型
- - Acquote getAcquote();
- - Acquote getAcquote(boolean latest);
+ - Acquote getAccount();
+ - Acquote getAccount(boolean latest);
 ##### 请求参数
 字段名|字段类型|说明
 ---|:--:|---
-latest|boolean|true->获取最新的Acquote，有访问过频问题 false->允许不是最新的
+latest|boolean|true->获取最新的getAccount，有访问过频问题 false->允许不是最新的
 ##### 返回参数
 字段类型|说明
 ---|---
