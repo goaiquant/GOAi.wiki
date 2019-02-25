@@ -302,11 +302,11 @@ trades|Trades|成交订单列表
 ### <a name="onAccount">onAccount：获取币对余额</a>
 ##### 说明：重写该方法，可自动对e进行主动推送币对余额
 ##### 函数原型
-> - protected void onAccount(Acquote acquote);
+> - protected void onAccount(Account account);
 ##### 请求参数
 字段名|字段类型|说明
 ---|:--:|---
-acquote|Acquote|币对余额
+account|Account|币对余额
 
 ### <a name="onOrders">onOrders：获取订单信息</a>
 ##### 说明：重写该方法，可自动对e进行主动推送Orders
