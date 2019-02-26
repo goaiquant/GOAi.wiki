@@ -77,8 +77,8 @@ Balances|账户下所有币余额信息
 
 ### <a name="getAccount">getAccount：获取某个币对账户信息</a>
 > ##### 函数原型
- - Acquote getAccount();
- - Acquote getAccount(boolean latest);
+ - Account getAccount();
+ - Account getAccount(boolean latest);
 ##### 请求参数
 字段名|字段类型|说明
 ---|:--:|---
@@ -86,7 +86,7 @@ latest|boolean|true->获取最新的getAccount，有访问过频问题 false->�
 ##### 返回参数
 字段类型|说明
 ---|---
-Acquote|某个币对账户信息类
+Account|某个币对账户信息类
 
 > - <a href="#getPrecisions">getPrecisions：获取所有币对精度信息</a>
 ### <a name="getPrecisions">getPrecisions：获取所有币对精度信息</a>
