@@ -372,7 +372,7 @@ Currency|String|币的名称：BTC、USD等
 free|BigDecimal|可用数量
 used|BigDecimal|冻结数量
 
-### <a name="Acquote">Acquote：某个币对账户信息类</a>
+### <a name="Account">Account：某个币对账户信息类</a>
 字段名|字段类型|说明
 ---|:--:|---
 time|Long|时间戳
